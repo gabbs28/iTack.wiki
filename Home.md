@@ -8,3 +8,5 @@
 ## [Database Schema](https://github.com/gabbs28/PinHub/wiki/Database-Schema)
 
 ## [Backend Routes](https://github.com/gabbs28/PinHub/wiki/Backend-Routes)
+
+## [Wireframe](https://github.com/gabbs28/PinHub/wiki/Wireframe)
